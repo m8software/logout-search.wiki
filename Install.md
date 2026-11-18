@@ -52,6 +52,9 @@ Other options (environment variables):
 
 ## What you need
 
-- 4 GB of free memory (the engine and the news, scores and weather beside it use about 2 GB)
-- 25 GB of free disk: 18 GB of search data, about 6 GB of add-ons, news and weather
-- About 11 GB to download, then about 1.7 GB of add-ons, then up to about 780 MB a day (see [Settings](Settings))
+Minimums:
+
+- **Memory:** 4 GB
+- **Processor:** 2 cores, 2015 or newer (Intel Core 6th generation, AMD Ryzen or Apple silicon)
+- **Storage:** 50 GB free, on an SSD
+
