@@ -32,6 +32,10 @@ and **BASE** is the folder above it (`…/logout-search`).
 | `logout-search autoupdate on\|off` | automatic updates |
 | `logout-search autoupdate at HOUR` | the daily check's two-hour window starts at HOUR (0–23) |
 | `logout-search autoupdate addons on\|off` | keep the add-ons installed and current |
+| `logout-search channel [stable\|beta]` | show or set the update channel: beta gets each new version a day before stable |
+| `logout-search doctor [--port 8090]` | one plain-text report (versions, data release, answers file, engine, last update and self-test, disk, timed test searches) to paste into a support email; nothing personal, none of your searches |
+| `logout-search mcp [--port 8090] [--print-config]` | web search for an AI app on this computer: a Model Context Protocol server on stdin/stdout that asks the engine on 127.0.0.1 (see [AI apps](AI-apps)); `--print-config` prints the block to paste into the app's settings |
+| `logout-search mcp --http [HOST:]PORT [--allow-origin HOST]` | the same server at `http://HOST:PORT/mcp`, for an app that takes an address; HOST defaults to 127.0.0.1; `--allow-origin` lets a web page served from HOST call it |
 | `logout-search autoupdate now` | check now (the running engine does it within a minute) |
 | `logout-search pin` | show the admin PIN |
 | `logout-search pin PIN` | set it (4 to 8 digits) |

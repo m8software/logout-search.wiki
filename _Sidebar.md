@@ -8,6 +8,8 @@
 - [Updating](Updating)
 - [Uninstalling](Uninstalling)
 - [Pairing devices](Pairing-devices)
+- [AI apps](AI-apps)
+- [Docker](Docker)
 - [Command reference](Command-reference)
 - [Troubleshooting](Troubleshooting)
 
