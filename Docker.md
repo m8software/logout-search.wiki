@@ -7,7 +7,9 @@ The browser extension and pairing phones are for the [desktop program](Install);
 
 ## Start it
 
-You need Docker with the compose plugin, about 30 GB of free disk (the download and the unpacked data sit side by side until it is checked) and 4 GB of memory.
+You need Docker with the compose plugin, about 40 GB of free disk and 4 GB of memory. The first start needs about 30
+GB while the download and the unpacked data sit side by side; once checked, the data takes 18 GB, and the first daily
+update adds the add-ons and the stored answers (about 9.5 GB more), so the volume settles at about 28 GB.
 
 ```sh
 mkdir logout-search && cd logout-search
@@ -49,7 +51,8 @@ To put another container on the same network, add it to this compose file, or at
 
 ## Updates
 
-- **Search data** updates by itself once a day. Set `LOGOUT_AUTOUPDATE=0` to turn that off.
+- **Search data** updates by itself once a day, with the add-ons and the stored answers. Set `LOGOUT_AUTOUPDATE=0` to
+  turn that off; the volume then stays at about 18 GB, and searches lack what the add-ons and stored answers give.
 - **The program** does not update itself in a container. Fetch the newer image: `docker compose pull && docker compose up -d`.
   If you built it yourself: `git pull`, then the build command again.
 

@@ -8,7 +8,9 @@ Download **logout-search-setup.exe** from <https://logout.cloud/download> and ru
 
 1. puts the program in `%LOCALAPPDATA%\logout-search\app`,
 2. downloads the search data (about 11 GB, 18 GB on disk) into `%LOCALAPPDATA%\logout-search\data`, checking every
-   file against our signed list; a stopped download carries on where it stopped when you run it again,
+   file against our signed list; a stopped download carries on where it stopped when you run it again. The first
+   daily update then adds the add-ons (about 6.5 GB) and the stored answers (about 3 GB), so an install settles at
+   about 28 GB,
 3. starts the engine as an icon in the corner of the taskbar, and at every sign-in after that,
 4. adds **logout search** to the Start menu and to Settings > Apps (to uninstall).
 
