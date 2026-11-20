@@ -68,6 +68,19 @@ search again and again for text the excerpts do not hold.
 
 The search stays on your computer. Opening a page contacts that page's site, the same as clicking a result.
 
+## Tell the model to stay with the results
+
+A small local model tends to pad a search result with what it remembers, and some of that is wrong. Put this in the
+app's system prompt (in most apps: settings, then "system prompt" or "custom instructions"):
+
+```
+Answer from the search results and give the address you used. Do not add facts that are not in them; if they do not say it, say so.
+```
+
+In a small trial with a 9 GB local model (two questions, two runs each), every answer without this line added
+facts that were not in the results, some of them wrong dates; with it, none did, and the answers were shorter.
+Large hosted models need it less.
+
 ## Limits
 
 - The AI app must run on the same computer as the engine. An app that runs inside a container connects by address.
