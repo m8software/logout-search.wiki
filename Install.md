@@ -16,8 +16,7 @@ No administrator rights are needed: everything is for your account only.
 
 ## macOS
 
-Download the macOS build from <https://logout.cloud/download>, unpack it and run `logout-search`. It sets itself up
-the same way, in `~/Library/Application Support/logout-search`, and starts at login through launchd.
+There is no macOS build for now. The [Docker](Docker) image is x86-64 only, so it does not cover Apple silicon either.
 
 ## Linux
 
@@ -55,6 +54,6 @@ Other options (environment variables):
 Minimums:
 
 - **Memory:** 4 GB
-- **Processor:** 2 cores, 2015 or newer (Intel Core 6th generation, AMD Ryzen or Apple silicon)
+- **Processor:** 2 cores, 2015 or newer (Intel Core 6th generation or AMD Ryzen)
 - **Storage:** 50 GB free, on an SSD
 

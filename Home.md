@@ -3,7 +3,7 @@
 Your own search engine, on your own computer. It answers your searches on search.logout.cloud from this computer, and
 your phone and other devices can pair with it and use it from anywhere, encrypted end to end.
 
-- **Download:** <https://logout.cloud/download> (Windows setup.exe, macOS, and a one-line install for Linux)
+- **Download:** <https://logout.cloud/download> (Windows setup.exe, and a one-line install for Linux; no macOS build for now)
 - **Source code:** this repository, under the AGPL-3.0 licence
 - **Search data:** <https://huggingface.co/datasets/logoutsearch/logout-search>, every file listed with its licence
 
@@ -11,7 +11,7 @@ your phone and other devices can pair with it and use it from anywhere, encrypte
 
 | Page | What is in it |
 |---|---|
-| [Install](Install) | Windows, macOS and Linux, what it downloads and where it puts it |
+| [Install](Install) | Windows and Linux, what it downloads and where it puts it |
 | [Linux](Linux) | Everything on Linux: update, uninstall, settings, logs |
 | [Windows](Windows) | The tray icon and its menus |
 | [Settings](Settings) | Data use, news, weather and scores, updates, add-ons, the admin PIN |
